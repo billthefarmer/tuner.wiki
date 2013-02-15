@@ -1,1 +1,50 @@
-Welcome to the tuner wiki!
+Introduction
+============
+
+An android accordion tuner with strobe and multiple notes.
+
+http://github.com/billthefarmer/tuner/wiki/images/Tuner-android.png
+http://github.com/billthefarmer/tuner/wiki/images/Settings-android.png
+http://github.com/billthefarmer/tuner/wiki/images/Landscape-android.png
+
+Using
+-----
+
+Hold the phone/tablet near the instrument, play a note and observe the display. In portrait the app shows a scope with the input signal, a spectrum showing the processed signal, the main display with the note value, cents error, frequency error etc, a strobe display and a meter display showing the cents error. In landscape the app shows just the main display and the meter.
+
+### Scope
+
+Touch the scope to add an input low pass filter to make it easier to tune bass reeds my removing harmonics. Touch again to remove it.
+
+### Spectrum
+
+Touch the spectrum to zoom in to the current note. The display can show up to eight reeds. Touch again to zoom back out. Touch and hold to add a downsampling feature to help with bass reeds. This might produce spurious results. Touch and hold again to remove.
+
+### Display
+
+Touch the display to lock the current results. Touch again to remove the lock. Display lock is not preserved if the screen is rotated. Touch and hold the display to switch between displaying the closest result to the reference note and up to eight results. This setting is not remembered the next time you use the app.
+
+### Strobe
+
+Touch the strobe to turn it on and off. Strobe colours are configurable in the settings.
+
+### Meter
+
+The meter shows the cents error up to plus or minus 50 cents.
+
+### Status bar
+
+The status bar shows the input sample rate and the status of the various settings.
+
+Settings
+--------
+
+The *input source* may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
+
+The input *sample rate* may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
+
+There are tick boxes for the *audio filter*, *downsample*, *spectrum zoom*, *multiple notes* and the *strobe*.
+
+If the strobe is turned on, there is an option to change the *colours*. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
+
+The *reference* frequency for 'A' may be changed over a limited range. This will be remembered, so change it back to 440Hz before you quit the app.
