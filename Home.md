@@ -4,8 +4,7 @@ Introduction
 An android accordion tuner with strobe and multiple notes.
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-android.png)
-
-![](http://github.com/billthefarmer/tuner/wiki/images/Settings-android.png)
+ ![](http://github.com/billthefarmer/tuner/wiki/images/Settings-android.png)
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-landscape.png)
 
