@@ -3,8 +3,8 @@ Introduction
 
 An android accordion tuner with strobe and multiple notes.
 
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-android.png)
- ![](http://github.com/billthefarmer/tuner/wiki/images/Settings-android.png)
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-portrait.png)&nbsp;
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-settings.png)
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-landscape.png)
 
@@ -45,6 +45,9 @@ The *input source* may be changed. This doesn't make any difference on my tablet
 The input *sample rate* may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
 
 There are tick boxes for the *audio filter*, *downsample*, *spectrum zoom*, *multiple notes* and the *strobe*.
+
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colour.png)
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)
 
 If the strobe is turned on, there is an option to change the *colours*. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
 
