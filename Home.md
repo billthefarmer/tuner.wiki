@@ -42,19 +42,19 @@ Settings
 
 ### Input source
 
-The _input source_ may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
+The **input source** may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
 
 ### Sample rate
 
-The input _sample rate_ may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
+The input **sample rate** may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
 
 ### Tickboxes
 
-There are tick boxes for the _audio filter_, _downsample_, _spectrum zoom_, _multiple notes_ and the _strobe_.
+There are tick boxes for the **audio filter**, **downsample**, **spectrum zoom**, **multiple notes** and the **strobe**.
 
 ### Strobe
 
-If the strobe is turned on, there is an option to change the _colours_. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
+If the strobe is turned on, there is an option to change the **colours**. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
 
 ### Colours
 
@@ -63,4 +63,6 @@ If the strobe is turned on, there is an option to change the _colours_. There ar
 
 ### Reference
 
-The _reference_ frequency for 'A' may be changed over a limited range. This will be remembered, so change it back to 440Hz before you quit the app.
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-reference.png)
+
+The **reference** frequency for 'A' may be changed over a limited range. This will be remembered, so change it back to 440Hz before you quit the app.
