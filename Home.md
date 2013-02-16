@@ -15,7 +15,7 @@ Hold the phone/tablet near the instrument, play a note and observe the display. 
 
 ### Scope
 
-Touch the scope to add an input low pass filter to make it easier to tune bass reeds my removing harmonics. Touch again to remove it.
+Touch the scope to add an input low pass filter to make it easier to tune bass reeds my removing harmonics. Touch again to remove it. The colours have been chosen both for clarity, and for that 'retro' look like a real piece of hardware.
 
 ### Spectrum
 
@@ -48,7 +48,7 @@ The **input source** may be changed. This doesn't make any difference on my tabl
 
 The input **sample rate** may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
 
-### Tickboxes
+### Tick boxes
 
 There are tick boxes for the **audio filter**, **downsample**, **spectrum zoom**, **multiple notes** and the **strobe**.
 
