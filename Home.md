@@ -46,7 +46,7 @@ The input *sample rate* may be changed. The best setting is 11025 samples/sec, b
 
 There are tick boxes for the *audio filter*, *downsample*, *spectrum zoom*, *multiple notes* and the *strobe*.
 
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colour.png)
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colour.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)
 
 If the strobe is turned on, there is an option to change the *colours*. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
