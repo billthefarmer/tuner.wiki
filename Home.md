@@ -40,15 +40,27 @@ The status bar shows the input sample rate and the status of the various setting
 Settings
 --------
 
-The *input source* may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
+### Input source
 
-The input *sample rate* may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
+The _input source_ may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
 
-There are tick boxes for the *audio filter*, *downsample*, *spectrum zoom*, *multiple notes* and the *strobe*.
+### Sample rate
+
+The input _sample rate_ may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
+
+### Tickboxes
+
+There are tick boxes for the _audio filter_, _downsample_, _spectrum zoom_, _multiple notes_ and the _strobe_.
+
+### Strobe
+
+If the strobe is turned on, there is an option to change the _colours_. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
+
+### Colours
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colour.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)
 
-If the strobe is turned on, there is an option to change the *colours*. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
+### Reference
 
-The *reference* frequency for 'A' may be changed over a limited range. This will be remembered, so change it back to 440Hz before you quit the app.
+The _reference_ frequency for 'A' may be changed over a limited range. This will be remembered, so change it back to 440Hz before you quit the app.
