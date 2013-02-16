@@ -19,7 +19,7 @@ Touch the scope to add an input low pass filter to make it easier to tune bass r
 
 ### Spectrum
 
-Touch the spectrum to zoom in to the current note. The display can show up to eight reeds. Touch again to zoom back out. Touch and hold to add a downsampling feature to help with bass reeds. This might produce spurious results. Touch and hold again to remove.
+Touch the spectrum to zoom in to the current note. The display can show up to eight reeds. Touch again to zoom back out. Touch and hold to add a downsampling feature to help with bass reeds. This may produce spurious results. Touch and hold again to remove.
 
 ### Display
 
@@ -40,23 +40,41 @@ The status bar shows the input sample rate and the status of the various setting
 Settings
 --------
 
-### Input source
+### Input
 
 The **input source** may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
 
-### Sample rate
+#### Sample rate
 
 The input **sample rate** may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
 
-### Tick boxes
+#### Audio filter
 
-There are tick boxes for the **audio filter**, **downsample**, **spectrum zoom**, **multiple notes** and the **strobe**.
+The are **audio filter** item controls a low pass filter in the audio input before processing.
+
+#### Downsample
+
+The **downsample** item controls a downsampling feature on the audio input during processing to help with bass reeds. This feature may cause spurious results
+
+### Display
+
+#### Spectrum zoom
+
+The **spectrum zoom** item controls the zoom feature of the spectrum display.
+
+#### Display multiple notes
+
+The **multiple notes** item controls the display of more than one result on the display.
 
 ### Strobe
 
-If the strobe is turned on, there is an option to change the **colours**. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
+#### Strobe
 
-### Colours
+The **strobe** item controls the strobe display.
+
+#### Strobe colours
+
+If the strobe is enabled, there is an option to change the **colours**. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour.
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colour.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)
