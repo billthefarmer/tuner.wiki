@@ -76,7 +76,7 @@ The **strobe** item controls the strobe display.
 
 If the strobe is enabled, there is an option to change the **colours**. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour. Touch the centre coloured circle for ach colour to see what it will look like on the left.
 
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)
+![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-reference.png)
 
 ### Reference
