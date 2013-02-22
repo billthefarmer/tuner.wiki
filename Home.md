@@ -31,7 +31,7 @@ Touch the strobe to turn it on and off. Strobe colours are configurable in the s
 
 ### Meter
 
-The meter shows the cents error up to plus or minus 50 cents.
+The meter shows the cents error up to plus or minus 50 cents. Touch the meter to keep the screen backlight on. Touch it again to allow the screen backlight to turn off.
 
 ### Status bar
 
@@ -44,10 +44,6 @@ Settings
 
 The **input source** may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
 
-#### Sample rate
-
-The input **sample rate** may be changed. The best setting is 11025 samples/sec, but not all settings may work on some devices. An error message will be displayed if there is a problem.
-
 #### Audio filter
 
 The are **audio filter** item controls a low pass filter in the audio input before processing.
@@ -57,6 +53,10 @@ The are **audio filter** item controls a low pass filter in the audio input befo
 The **downsample** item controls a downsampling feature on the audio input during processing to help with bass reeds. This feature may cause spurious results
 
 ### Display
+
+#### Keep the display on 
+
+The **screen** item controls the display backlight.
 
 #### Spectrum zoom
 
@@ -74,7 +74,7 @@ The **strobe** item controls the strobe display.
 
 #### Strobe colours
 
-If the strobe is enabled, there is an option to change the **colours**. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the coloured circle to select a colour. Touch the centre coloured circle for ach colour to see what it will look like on the left.
+If the strobe is enabled, there is an option to change the **colours**. There are three predefined settings and a custom setting. If the custom setting is selected the two colours may be changed individually. touch the outer coloured circle to select a colour. Touch the centre coloured circle for each colour to see what it will look like on the left.
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-reference.png)
