@@ -40,9 +40,11 @@ The status bar shows the input sample rate and the status of the various setting
 Settings
 --------
 
+All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
+
 ### Input
 
-The **input source** may be changed. This doesn't make any difference on my tablet, but it may on a phone. All the settings are preserved except the multiple note option and will be remembered the next time you use the app.
+The **input source** may be changed. This doesn't make any difference on my tablet, but it may on a phone.
 
 #### Audio filter
 
