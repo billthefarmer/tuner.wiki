@@ -11,7 +11,7 @@ An android accordion tuner with strobe and multiple notes.
 Using
 -----
 
-Hold the phone/tablet near the instrument, play a note and observe the display. In portrait the app shows a scope with the input signal, a spectrum showing the processed signal, the main display with the note value, cents error, frequency error etc, a strobe display and a meter display showing the cents error. In landscape the app shows just the main display and the meter.
+Hold the phone/tablet near the instrument, play a note and observe the display. In portrait the app shows a scope with the input signal, a spectrum showing the processed signal, the main display with the note value, cents error, frequency error etc, a strobe display and a meter display showing the cents error. In landscape the app shows just the main display and the meter. Using the touch setting changes below causes a short notification message to pop up for a few seconds.
 
 ### Scope
 
@@ -31,7 +31,7 @@ Touch the strobe to turn it on and off. Strobe colours are configurable in the s
 
 ### Meter
 
-The meter shows the cents error up to plus or minus 50 cents. Touch the meter to keep the screen backlight on. Touch it again to allow the screen backlight to turn off.
+The meter shows the cents error up to plus or minus 50 cents. Touch the meter to copy the results to the clipboard. Touch and hold the meter to keep the screen backlight on. Touch and hold again to allow the screen backlight to turn off.
 
 ### Status bar
 
