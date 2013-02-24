@@ -31,7 +31,7 @@ Touch the strobe to turn it on and off. Strobe colours are configurable in the s
 
 ### Meter
 
-The meter shows the cents error up to plus or minus 50 cents. Touch the meter to copy the results to the clipboard. Touch and hold the meter to keep the screen backlight on. Touch and hold again to allow the screen backlight to turn off.
+The meter shows the cents error up to plus or minus 50 cents. Touch the meter to copy the results to the clipboard. Touch and hold to prevent the display turning itself off. Touch and hold again to allow the display to turn off.
 
 ### Status bar
 
@@ -56,7 +56,7 @@ The **downsample** item controls a downsampling feature on the audio input durin
 
 ### Display
 
-#### Keep the display on 
+#### Keep the display on
 
 The **screen** item controls the display backlight.
 
