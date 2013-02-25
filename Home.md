@@ -1,7 +1,7 @@
 Introduction
 ============
 
-An android accordion tuner with strobe and multiple notes.
+An android accordion tuner with strobe and multiple notes. The Windows, Mac and this version of this project are also on [Google code](https://code.google.com/p/ctuner "https://code.google.com/p/ctuner").
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-portrait.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-settings.png)
