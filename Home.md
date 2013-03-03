@@ -44,7 +44,7 @@ All the settings are preserved except the multiple note option and will be remem
 
 ### Input
 
-The **input source** may be changed. This doesn't make any difference on my tablet, but it may on a phone.
+The **input source** may be changed. If a source that isn't present on the device is selected an error message will appear. Select the default source or the microphone. In theory you could use this feature to tune an instrument at the other end of a phone call.
 
 #### Audio filter
 
@@ -52,13 +52,13 @@ The are **audio filter** item controls a low pass filter in the audio input befo
 
 #### Downsample
 
-The **downsample** item controls a downsampling feature on the audio input during processing to help with bass reeds. This feature may cause spurious results
+The **downsample** item controls a downsampling feature on the audio input during processing to help with bass reeds. Use with caution, it may generate spurious results
 
 ### Display
 
-#### Keep the display on
+#### Keep the screen on
 
-The **screen** item controls the display backlight.
+The **screen** item stops the screen turning itself off.
 
 #### Spectrum zoom
 
@@ -80,6 +80,10 @@ If the strobe is enabled, there is an option to change the **colours**. There ar
 
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-reference.png)
+
+### About
+
+The **about* item shows the copyright and licence.
 
 ### Reference
 
