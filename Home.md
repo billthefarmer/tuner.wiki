@@ -84,7 +84,7 @@ If the strobe is enabled, there is an option to change the **colours**. There ar
 
 ### About
 
-The **about* item shows the copyright and licence.
+The **about** item shows the copyright and licence.
 
 ### Reference
 
