@@ -82,10 +82,10 @@ If the strobe is enabled, there is an option to change the **colours**. There ar
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)&nbsp;
 ![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-reference.png)
 
-### About
-
-The **about** item shows the copyright and licence.
-
 ### Reference
 
 The **reference** frequency for 'A' may be changed over a limited range. This will be remembered, so change it back to 440Hz before you quit the app.
+
+### About
+
+The **about** item shows the copyright and licence.
