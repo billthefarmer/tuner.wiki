@@ -7,11 +7,11 @@ Windows, Mac and the Android version of this project are also on
 "https://code.google.com/p/ctuner"). The apk may be found on
 [F-Droid](http://f-droid.org/repository/browse/?fdcategory=Multimedia&fdid=org.billthefarmer.tuner&fdpage=1).
 
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-portrait.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-portrait.png)
 &nbsp;
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-settings.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-settings.png)
 
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-landscape.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-landscape.png)
 
 Using
 -----
@@ -119,9 +119,9 @@ changed individually. touch the outer coloured circle to select a
 colour. Touch the centre coloured circle for each colour to see what
 it will look like on the left.
 
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-colourpicker.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-colourpicker.png)
 &nbsp;
-![](http://github.com/billthefarmer/tuner/wiki/images/Tuner-reference.png)
+![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-reference.png)
 
 ### Reference
 
