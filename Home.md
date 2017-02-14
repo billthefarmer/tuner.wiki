@@ -129,6 +129,9 @@ The **reference** frequency for 'A' may be changed over a limited
 range. This will be remembered, so change it back to 440Hz before you
 quit the app.
 
+The **transpose** item allows transposition of the note display. This
+will be remembered, so change it back if no longer required.
+
 ### About
 
 The **about** item shows the copyright and licence.
