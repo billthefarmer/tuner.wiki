@@ -128,6 +128,10 @@ quit the app.
 The **transpose** item allows transposition of the note display. This
 will be remembered, so change it back if no longer required.
 
+### Theme
+
+The **dark theme** item allows use of the dark theme.
+
 ### About
 
 The **about** item shows the copyright and licence.
