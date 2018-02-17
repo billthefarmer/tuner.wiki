@@ -2,9 +2,9 @@ Introduction
 ============
 
 An android accordion tuner with strobe and multiple notes. The
-Windows, Mac and the Android version of this project are also on
-[Google code](https://code.google.com/p/ctuner
-"https://code.google.com/p/ctuner"). The apk may be found on
+Windows, Mac and the Linux version of this project are also on
+[Github](https://github.com/billthefarmer/c-tuner
+"https://github.com/billthefarmer/c-tuner"). The apk may be found on
 [F-Droid](http://f-droid.org/repository/browse/?fdcategory=Multimedia&fdid=org.billthefarmer.tuner&fdpage=1).
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-portrait.png) &nbsp; ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-settings.png)
