@@ -49,7 +49,7 @@ setting is not remembered the next time you use the app.
 ### Strobe
 
 Touch the strobe to turn it on and off. Strobe colours are
-configurable in the settings.
+configurable in the settings. Touch and hold to change theme.
 
 ### Meter
 
