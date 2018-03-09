@@ -26,9 +26,10 @@ below causes a short notification message to pop up for a few seconds.
 ### Scope
 
 Touch the scope to add an input low pass filter to make it easier to
-tune bass reeds by removing harmonics. Touch again to remove it. The
-colours have been chosen both for clarity, and for that 'retro' look
-like a real piece of hardware.
+tune bass reeds by removing harmonics. Touch again to remove it. Touch
+and hold to add a fundamental filter. Touch and hold again to remove
+it. The colours have been chosen both for clarity, and for that
+'retro' look like a real piece of hardware.
 
 ### Spectrum
 
@@ -101,6 +102,20 @@ display.
 
 The **multiple notes** item controls the display of more than one
 result on the display. This setting is not preserved.
+
+### Note filter
+
+#### Fundamental filter
+
+The **fundamental filter** controls the fundamental filter.
+
+#### Note filter
+
+Pick which notes you would like to appear in the display.
+
+### Octave filter
+
+Pick which octaves you would like to appear in the display.
 
 ### Strobe
 
