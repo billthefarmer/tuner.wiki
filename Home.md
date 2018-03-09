@@ -105,15 +105,15 @@ result on the display. This setting is not preserved.
 
 ### Note filter
 
-#### Fundamental filter
+The **fundamental filter** item enables the fundamental filter.
 
-The **fundamental filter** controls the fundamental filter.
+The **note filters** item enables the note and octave filters.
 
 #### Note filter
 
 Pick which notes you would like to appear in the display.
 
-### Octave filter
+#### Octave filter
 
 Pick which octaves you would like to appear in the display.
 
