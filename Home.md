@@ -48,8 +48,13 @@ setting is not remembered the next time you use the app.
 
 ### Strobe
 
-Touch the strobe to turn it on and off. Strobe colours are
+Touch the strobe to turn it on and off. The staff will display instead. Strobe colours are
 configurable in the settings. Touch and hold to change theme.
+
+### Staff
+
+Touch the staff to turn it on and off. The strobe will display instead.
+Touch and hold to change theme.
 
 ### Meter
 
