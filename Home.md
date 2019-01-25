@@ -54,14 +54,16 @@ configurable in the settings. Touch and hold to change theme.
 ### Staff
 
 Touch the staff to turn it on and off. The strobe will display instead.
-Touch and hold to change theme.
+Touch and hold to change theme. In landscape touch the staff to lock the
+current results.
 
 ### Meter
 
 The meter shows the cents error up to plus or minus 50 cents. Touch
 the meter to copy the results to the clipboard. Touch and hold to
 prevent the display turning itself off. Touch and hold again to allow
-the display to turn off.
+the display to turn off. In landscape touch the meter to switch between
+the display and the staff.
 
 ### Status bar
 
