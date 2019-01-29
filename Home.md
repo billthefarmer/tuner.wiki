@@ -1,5 +1,4 @@
-Introduction
-============
+# Introduction
 
 An android accordion tuner with strobe and multiple notes. The
 Windows, Mac and the Linux version of this project are also on
@@ -11,8 +10,7 @@ Windows, Mac and the Linux version of this project are also on
 
 ![](https://github.com/billthefarmer/billthefarmer.github.io/raw/master/images/Tuner-landscape.png)
 
-Using
------
+## Using
 
 Hold the phone/tablet near the instrument, play a note and observe the
 display. In portrait the app shows a scope with the input signal, a
@@ -22,6 +20,15 @@ display showing the cents error. In landscape the app shows just the
 main display and the meter. There is a signal indicator in the action
 bar which is useful in landscape mode. Using the touch setting changes
 below causes a short notification message to pop up for a few seconds.
+
+### Temperament
+
+The app defaults to **equal** temperament and the key of **C**. 32
+temperaments are available in the settings.
+
+For all temperaments except for equal it is necessary to choose a key.
+If you don't understand why, you probably shouldn't be using anything
+ other than equal temperament. See [Musical temperament](https://en.wikipedia.org/wiki/Musical_temperament).
 
 ### Scope
 
