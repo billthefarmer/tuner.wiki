@@ -15,20 +15,40 @@ Windows, Mac and the Linux version of this project are also on
 Hold the phone/tablet near the instrument, play a note and observe the
 display. In portrait the app shows a scope with the input signal, a
 spectrum showing the processed signal, the main display with the note
-value, cents error, frequency error etc, a strobe display and a meter
+value, cents error, frequency error etc, a strobe display or staff display and a meter
 display showing the cents error. In landscape the app shows just the
-main display and the meter. There is a signal indicator in the action
+main display or staff and the meter. There is a signal indicator in the action
 bar which is useful in landscape mode. Using the touch setting changes
 below causes a short notification message to pop up for a few seconds.
 
-### Temperament
+### Temperaments
 
 The app defaults to **equal** temperament and the key of **C**. 32
 temperaments are available in the settings.
 
 For all temperaments except for equal it is necessary to choose a key.
-If you don't understand why, you probably shouldn't be using anything
- other than equal temperament. See [Musical temperament](https://en.wikipedia.org/wiki/Musical_temperament).
+Note that the display may show a cents
+variation greater than 50 for some notes in some temperament due to
+the interval between notes being greater than 100 cents. See [Musical temperament](https://en.wikipedia.org/wiki/Musical_temperament).
+
+### Custom Temperaments
+
+You may load custom temperaments by placing a file
+in `Tuner/Custom.txt`. The file should contain one or more
+entries formatted as property entries. The format is
+documented [here](https://developer.android.com/reference/java/util/Properties#load\(java.io.Reader\)).
+
+```properties
+# Custom Temperaments<br>
+Custom: 1.000000000, 1.067871094, 1.125000000, 1.185185185, \<br>
+        1.265625000, 1.333333333, 1.423828125, 1.500000000, \<br>
+        1.601806641, 1.687500000, 1.777777778, 1.898437500<br>
+```
+
+Entries will be loaded and displayed in **Settings** in
+alphabetical order at the end of the list. Erroneous entries will
+either be ignored or replaced with ones (1.0). Changes to the
+contents of the custom file will be loaded in **Settings**.
 
 ### Scope
 
