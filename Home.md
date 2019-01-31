@@ -24,9 +24,8 @@ below causes a short notification message to pop up for a few seconds.
 ### Temperaments
 
 The app defaults to **equal** temperament and the key of **C**. 32
-temperaments are available in the settings.
-
-For all temperaments except for equal it is necessary to choose a key.
+temperaments are available in the settings. For all temperaments
+except for equal it is necessary to choose a key.
 Note that the display may show a cents
 variation greater than 50 for some notes in some temperament due to
 the interval between notes being greater than 100 cents. See [Musical temperament](https://en.wikipedia.org/wiki/Musical_temperament).
