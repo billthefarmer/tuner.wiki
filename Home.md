@@ -15,27 +15,29 @@ Windows, Mac and the Linux version of this project are also on
 Hold the phone/tablet near the instrument, play a note and observe the
 display. In portrait the app shows a scope with the input signal, a
 spectrum showing the processed signal, the main display with the note
-value, cents error, frequency error etc, a strobe display or staff display and a meter
-display showing the cents error. In landscape the app shows just the
-main display or staff and the meter. There is a signal indicator in the action
-bar which is useful in landscape mode. Using the touch setting changes
-below causes a short notification message to pop up for a few seconds.
+value, cents error, frequency error etc, a strobe display or staff
+display and a meter display showing the cents error. In landscape the
+app shows just the main display or staff and the meter. There is a
+signal indicator in the action bar which is useful in landscape
+mode. Using the touch setting changes below causes a short
+notification message to pop up for a few seconds.
 
 ### Temperaments
 
 The app defaults to **equal** temperament and the key of **C**. 32
 temperaments are available in the settings. For all temperaments
-except for equal it is necessary to choose a key.
-Note that the display may show a cents
-variation greater than 50 for some notes in some temperament due to
-the interval between notes being greater than 100 cents. See [Musical temperament](https://en.wikipedia.org/wiki/Musical_temperament).
+except for equal it is necessary to choose a key.  Note that the
+display may show a cents variation greater than 50 for some notes in
+some temperament due to the interval between notes being greater than
+100 cents. See [Musical
+temperament](https://en.wikipedia.org/wiki/Musical_temperament).
 
 ### Custom Temperaments
 
-You may load custom temperaments by placing a file
-in `Tuner/Custom.txt`. The file should contain one or more
-entries formatted as property entries. The format is
-documented [here](https://developer.android.com/reference/java/util/Properties#load\(java.io.Reader\)).
+You may load custom temperaments by placing a file in
+`Tuner/Custom.txt`. The file should contain one or more entries
+formatted as property entries. The format is documented
+[here](https://developer.android.com/reference/java/util/Properties#load\(java.io.Reader\)).
 
 ```properties
 # Custom Temperaments
@@ -44,10 +46,10 @@ Custom: 1.000000000, 1.067871094, 1.125000000, 1.185185185, \
         1.601806641, 1.687500000, 1.777777778, 1.898437500
 ```
 
-Entries will be loaded and displayed in **Settings** in
-alphabetical order at the end of the list. Erroneous entries will
-either be ignored or replaced with ones (1.0). Changes to the
-contents of the custom file will be loaded in **Settings**.
+Entries will be loaded and displayed in **Settings** in alphabetical
+order at the end of the list. Erroneous entries will either be ignored
+or replaced with ones (1.0). Changes to the contents of the custom
+file will be loaded in **Settings**.
 
 ### Scope
 
@@ -74,8 +76,9 @@ setting is not remembered the next time you use the app.
 
 ### Strobe
 
-Touch the strobe to turn it on and off. The staff will display instead. Strobe colours are
-configurable in the settings. Touch and hold to change theme.
+Touch the strobe to turn it on and off. The staff will display
+instead. Strobe colours are configurable in the settings. Touch and
+hold to change theme.
 
 ### Staff
 
@@ -179,14 +182,13 @@ will be remembered, so change it back if no longer required.
 ### Temperament
 
 The **temperament** item enables the use of different
-temperaments. This will be remembered, so change it back
-to **equal** if no longer required.
+temperaments. This will be remembered, so change it back to **equal**
+if no longer required.
 
 ### Key
 
-The **key** item enables the use of different keys with the
-selected temperament. It makes no difference in the **equal**
-temperament.
+The **key** item enables the use of different keys with the selected
+temperament. It makes no difference in the **equal** temperament.
 
 ### Theme
 
