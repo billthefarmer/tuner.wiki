@@ -38,10 +38,10 @@ entries formatted as property entries. The format is
 documented [here](https://developer.android.com/reference/java/util/Properties#load\(java.io.Reader\)).
 
 ```properties
-# Custom Temperaments<br>
-Custom: 1.000000000, 1.067871094, 1.125000000, 1.185185185, \<br>
-        1.265625000, 1.333333333, 1.423828125, 1.500000000, \<br>
-        1.601806641, 1.687500000, 1.777777778, 1.898437500<br>
+# Custom Temperaments
+Custom: 1.000000000, 1.067871094, 1.125000000, 1.185185185, \
+        1.265625000, 1.333333333, 1.423828125, 1.500000000, \
+        1.601806641, 1.687500000, 1.777777778, 1.898437500
 ```
 
 Entries will be loaded and displayed in **Settings** in
@@ -175,6 +175,18 @@ quit the app.
 
 The **transpose** item allows transposition of the note display. This
 will be remembered, so change it back if no longer required.
+
+### Temperament
+
+The **temperament** item enables the use of different
+temperaments. This will be remembered, so change it back
+to **equal** if no longer required.
+
+### Key
+
+The **key** item enables the use of different keys with the
+selected temperament. It makes no difference in the **equal**
+temperament.
 
 ### Theme
 
