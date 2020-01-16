@@ -109,8 +109,7 @@ will be remembered the next time you use the app.
 
 The **input source** may be changed. If a source that isn't present on
 the device is selected an error message will appear. Select the
-default source or the microphone. In theory you could use this feature
-to tune an instrument at the other end of a phone call.
+default source or the microphone.
 
 #### Audio filter
 
